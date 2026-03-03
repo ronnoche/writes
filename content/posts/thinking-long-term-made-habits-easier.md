@@ -2,7 +2,7 @@
 title: "Thinking long term made habits easier"
 slug: "thinking-long-term-made-habits-easier"
 date: "2022-08-04"
-tags: ["Psychology", "Learning"]
+tags: ["Thoughts"]
 excerpt: "A short reminder that long-term thinking supports consistency and self-compassion."
 ---
 

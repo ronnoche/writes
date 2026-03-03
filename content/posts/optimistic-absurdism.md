@@ -2,7 +2,7 @@
 title: "Optimistic Absurdism"
 slug: "optimistic-absurdism"
 date: "2022-05-17"
-tags: ["Philosophy"]
+tags: ["Thoughts"]
 excerpt: "A brief note on meaning in an indifferent universe and care between people."
 ---
 

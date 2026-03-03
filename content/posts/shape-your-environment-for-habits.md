@@ -2,7 +2,7 @@
 title: "Shape your environment for habits"
 slug: "shape-your-environment-for-habits"
 date: "2022-06-13"
-tags: ["Psychology", "Learning"]
+tags: ["Psychology", "Thoughts"]
 excerpt: "A reminder that sustainable habit formation depends more on environment than motivation."
 ---
 

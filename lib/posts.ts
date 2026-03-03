@@ -6,7 +6,7 @@ import type { Post, PostType } from './types'
 import { TAG_ALIASES, TAG_FILTER_ORDER } from './tags'
 
 const POSTS_DIR = path.join(process.cwd(), 'content', 'posts')
-const POSTS_PER_PAGE = 10
+const POSTS_PER_PAGE = 6
 
 function getSlugFromFilename(filename: string): string {
   return filename.replace(/\.md$/, '')

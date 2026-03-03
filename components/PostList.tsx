@@ -8,7 +8,7 @@ interface PostListProps {
   posts: Post[]
 }
 
-const PAGE_SIZE = 10
+const PAGE_SIZE = 6
 
 export function PostList({ posts }: PostListProps) {
   const [visibleCount, setVisibleCount] = useState(PAGE_SIZE)
@@ -44,7 +44,7 @@ export function PostList({ posts }: PostListProps) {
         </div>
       ) : (
         <p className="mt-8 text-center text-sm text-stone-600 dark:text-stone-200">
-          Congrats! You&apos;ve scrolled far down. No more thoughts.
+          Congrats! You&apos;ve scrolled far down.
         </p>
       )}
     </div>

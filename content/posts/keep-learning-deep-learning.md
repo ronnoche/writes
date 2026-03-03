@@ -2,7 +2,7 @@
 title: "Keep learning, deep learning"
 slug: "keep-learning-deep-learning"
 date: "2021-10-18"
-tags: ["Learning"]
+tags: ["Thoughts"]
 excerpt: "In informational capitalism, learning fast and deep is a core human advantage."
 ---
 

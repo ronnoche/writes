@@ -37,12 +37,13 @@ export default async function PostPage({ params }: PageProps) {
       <header className="mb-8">
         <div className="mb-4 flex flex-wrap gap-2">
           {post.tags.map((tag) => (
-            <span
+            <Link
               key={tag}
-              className="rounded-sm border border-black bg-stone-100 px-2 py-0.5 text-xs font-medium dark:border-white dark:bg-stone-800"
+              href={`/?tag=${encodeURIComponent(tag)}`}
+              className="rounded-sm border border-black bg-stone-100 px-2 py-0.5 text-xs font-medium underline-offset-2 hover:underline dark:border-white dark:bg-stone-800"
             >
               {tag}
-            </span>
+            </Link>
           ))}
         </div>
         <h1 className="font-heading text-3xl font-bold text-black dark:text-white">

@@ -2,7 +2,7 @@
 title: "Meaning in chaos"
 slug: "meaning-in-chaos"
 date: "2020-05-14"
-tags: ["Philosophy"]
+tags: ["Thoughts", "Philosophy"]
 excerpt: "Life trends toward disorder, and our task is to create meaning within the chaos."
 ---
 

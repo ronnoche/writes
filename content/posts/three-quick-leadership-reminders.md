@@ -2,7 +2,7 @@
 title: "Three quick leadership reminders"
 slug: "three-quick-leadership-reminders"
 date: "2022-06-07"
-tags: ["Psychology", "Learning"]
+tags: ["Psychology", "Thoughts"]
 excerpt: "Notes from a quick read on goals, praise, and redirection in team leadership."
 ---
 

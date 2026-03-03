@@ -39,12 +39,14 @@ export function PostCard({ post }: PostCardProps) {
         <div className="flex h-full flex-col p-4">
           <div className="mb-2 flex flex-wrap gap-2">
             {post.tags.map((tag) => (
-              <span
+              <Link
                 key={tag}
-                className="rounded-sm border border-black bg-stone-100 px-2 py-0.5 text-xs font-medium dark:border-white dark:bg-stone-800"
+                href={`/?tag=${encodeURIComponent(tag)}`}
+                className="rounded-sm border border-black bg-stone-100 px-2 py-0.5 text-xs font-medium underline-offset-2 hover:underline dark:border-white dark:bg-stone-800"
+                onClick={(event) => event.stopPropagation()}
               >
                 {tag}
-              </span>
+              </Link>
             ))}
           </div>
           <h2 className="font-heading text-lg font-bold text-black dark:text-white">

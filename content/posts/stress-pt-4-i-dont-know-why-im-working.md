@@ -2,7 +2,7 @@
 title: "Stress pt4: 'I don't know why I'm working'"
 slug: "stress-pt-4-i-dont-know-why-im-working"
 date: "2023-02-01"
-tags: ["Psychology", "Philosophy"]
+tags: ["Psychology"]
 excerpt: "On existential stress at work and finding meaning through effort, process, and growth."
 ---
 

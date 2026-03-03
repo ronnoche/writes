@@ -2,7 +2,7 @@
 title: "Rest is part of work"
 slug: "rest-is-part-of-work"
 date: "2022-05-23"
-tags: ["Psychology"]
+tags: ["Thoughts"]
 excerpt: "Life and work are not separate. Rest is part of the work itself."
 ---
 

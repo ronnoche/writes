@@ -2,7 +2,7 @@
 title: "One step at a time"
 slug: "one-step-at-a-time-learning-allowance"
 date: "2021-09-09"
-tags: ["Thoughts", "Learning"]
+tags: ["Thoughts"]
 excerpt: "Give yourself a learning allowance while doing new things and growing through mistakes."
 ---
 

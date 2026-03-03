@@ -2,7 +2,7 @@
 title: "We are still under construction"
 slug: "we-are-still-under-construction"
 date: "2021-03-07"
-tags: ["Thoughts", "Psychology"]
+tags: ["Thoughts"]
 excerpt: "A growth principle: we are works in progress, so keep growing and fail forward."
 ---
 
