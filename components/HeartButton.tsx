@@ -63,22 +63,38 @@ export function HeartButton({ slug }: HeartButtonProps) {
 
   if (count === null) return null
 
+  const displayCount = !hearted && count === 0 ? '+1' : count
+
   return (
     <button
       type="button"
       onClick={handleClick}
       disabled={hearted || loading}
       aria-label={hearted ? 'Already hearted' : 'Add a heart'}
-      className={`inline-flex items-center gap-2 rounded-sm border-2 px-3 py-1.5 text-sm font-medium transition-shadow ${
+      className={`inline-flex items-center gap-2 px-3 py-1.5 text-sm font-medium ${
         hearted || loading
-          ? 'cursor-not-allowed border-stone-300 bg-stone-100 text-stone-500 dark:border-stone-600 dark:bg-stone-800 dark:text-stone-500'
-          : 'border-black bg-white text-black hover:shadow-[3px_3px_0px_#000] dark:border-white dark:bg-stone-900 dark:text-white dark:hover:shadow-[3px_3px_0px_#fff]'
+          ? 'cursor-not-allowed bg-transparent text-stone-500 dark:text-stone-500'
+          : 'group bg-transparent text-stone-600 transition-colors transition-transform duration-150 ease-out hover:text-red-500 dark:text-stone-300 dark:hover:text-red-400'
       }`}
     >
-      <span className={hearted ? 'text-red-500' : ''}>
+      <span
+        className={`text-xl ${
+          hearted || loading
+            ? 'text-red-500'
+            : 'transform transition-transform duration-150 ease-out group-hover:scale-110 group-hover:-translate-y-0.5 group-hover:text-red-500'
+        }`}
+      >
         {hearted ? '♥' : '♡'}
       </span>
-      <span>{count}</span>
+      <span
+        className={
+          hearted || loading
+            ? ''
+            : 'transform transition-transform duration-150 ease-out group-hover:scale-110 group-hover:-translate-y-0.5 group-hover:text-red-500'
+        }
+      >
+        {displayCount}
+      </span>
     </button>
   )
 }

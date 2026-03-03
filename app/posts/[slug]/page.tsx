@@ -76,38 +76,39 @@ export default async function PostPage({ params }: PageProps) {
       />
 
       <div className="mt-12 border-t-2 border-black pt-8 dark:border-white">
-        <HeartButton slug={slug} />
-      </div>
+        <nav
+          className="flex items-center justify-between gap-4"
+          aria-label="Post navigation"
+        >
+          {previousPost ? (
+            <Link
+              href={`/posts/${previousPost.slug}`}
+              className="rounded-sm border-2 border-black bg-white px-4 py-2 text-sm font-medium text-black transition-shadow hover:shadow-[3px_3px_0px_#000] dark:border-white dark:bg-stone-800 dark:text-white dark:hover:shadow-[3px_3px_0px_#fff]"
+            >
+              ← Previous
+            </Link>
+          ) : (
+            <span className="cursor-not-allowed rounded-sm border-2 border-stone-300 bg-stone-100 px-4 py-2 text-sm text-stone-400 dark:border-stone-600 dark:bg-stone-800 dark:text-stone-500">
+              ← Previous
+            </span>
+          )}
 
-      <nav
-        className="mt-8 flex items-center justify-between gap-4"
-        aria-label="Post navigation"
-      >
-        {previousPost ? (
-          <Link
-            href={`/posts/${previousPost.slug}`}
-            className="rounded-sm border-2 border-black bg-white px-4 py-2 text-sm font-medium text-black transition-shadow hover:shadow-[3px_3px_0px_#000] dark:border-white dark:bg-stone-800 dark:text-white dark:hover:shadow-[3px_3px_0px_#fff]"
-          >
-            ← Previous
-          </Link>
-        ) : (
-          <span className="cursor-not-allowed rounded-sm border-2 border-stone-300 bg-stone-100 px-4 py-2 text-sm text-stone-400 dark:border-stone-600 dark:bg-stone-800 dark:text-stone-500">
-            ← Previous
-          </span>
-        )}
-        {nextPost ? (
-          <Link
-            href={`/posts/${nextPost.slug}`}
-            className="rounded-sm border-2 border-black bg-white px-4 py-2 text-sm font-medium text-black transition-shadow hover:shadow-[3px_3px_0px_#000] dark:border-white dark:bg-stone-800 dark:text-white dark:hover:shadow-[3px_3px_0px_#fff]"
-          >
-            Next →
-          </Link>
-        ) : (
-          <span className="cursor-not-allowed rounded-sm border-2 border-stone-300 bg-stone-100 px-4 py-2 text-sm text-stone-400 dark:border-stone-600 dark:bg-stone-800 dark:text-stone-500">
-            Next →
-          </span>
-        )}
-      </nav>
+          <HeartButton slug={slug} />
+
+          {nextPost ? (
+            <Link
+              href={`/posts/${nextPost.slug}`}
+              className="rounded-sm border-2 border-black bg-white px-4 py-2 text-sm font-medium text-black transition-shadow hover:shadow-[3px_3px_0px_#000] dark:border-white dark:bg-stone-800 dark:text-white dark:hover:shadow-[3px_3px_0px_#fff]"
+            >
+              Next →
+            </Link>
+          ) : (
+            <span className="cursor-not-allowed rounded-sm border-2 border-stone-300 bg-stone-100 px-4 py-2 text-sm text-stone-400 dark:border-stone-600 dark:bg-stone-800 dark:text-stone-500">
+              Next →
+            </span>
+          )}
+        </nav>
+      </div>
     </article>
   )
 }
